@@ -6,3 +6,4 @@ But Anfisa liked to use cheese with size less then master did as well as becomes
 You have find the area S of the figure which formed by Anfisa when she cuts the piece.
 
 *E = mc<sup>2</sup>*
+\Epsilon 
