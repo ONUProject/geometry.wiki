@@ -1,3 +1,5 @@
+<script src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML" type="text/javascript"></script>
+
 **Condition of the problem**
 The master was making dinner for Anfisa which symbolize 2008 year. He used a special knife which cuts up the cheese on the identical rectangular parallelepipeds with basis like square with the side of A and the high B.
 
@@ -5,13 +7,4 @@ But Anfisa liked to use cheese with size less then master did as well as becomes
 
 You have find the area S of the figure which formed by Anfisa when she cuts the piece.
 
-*E = mc<sup>2</sup>*
-\Epsilon 
-$ \sum_{\forall i}{x_i^{2}} $
-
-This math is inline $`a^2+b^2=c^2`$.
-
-This is on a separate line
-```math
-a^2+b^2=c^2
-```
+you can use an inline formula $$\forall x \in R$$ like this one
