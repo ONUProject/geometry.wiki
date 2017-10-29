@@ -8,3 +8,10 @@ You have find the area S of the figure which formed by Anfisa when she cuts the 
 *E = mc<sup>2</sup>*
 \Epsilon 
 $ \sum_{\forall i}{x_i^{2}} $
+
+This math is inline $`a^2+b^2=c^2`$.
+
+This is on a separate line
+```math
+a^2+b^2=c^2
+```
