@@ -7,3 +7,4 @@ You have find the area S of the figure which formed by Anfisa when she cuts the 
 
 *E = mc<sup>2</sup>*
 \Epsilon 
+$ \sum_{\forall i}{x_i^{2}} $
