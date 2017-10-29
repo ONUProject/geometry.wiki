@@ -5,6 +5,4 @@ But Anfisa liked to use cheese with size less then master did as well as becomes
 
 You have find the area S of the figure which formed by Anfisa when she cuts the piece.
 
-\begin{equation}\label{eq:fourierrow}
-f(x) = \frac{A_0}{2} + \sum \limits_{n=1}^{\infty} A_n \cos \left( \frac{2 n \pi x}{\nu} - \alpha_n \right) 
-\end{equation}
+_E = mc ^2^_
