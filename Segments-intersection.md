@@ -10,4 +10,4 @@ Print the word "Yes", if segments have common point, or "No" - otherwise.
 **Solution**
 Function _sgn_ receives a number _n_ and returns -1 if _n_<0, 1 if _n_>0 and 0 if n==0.
 
-Function intersect_linalg receives coordinates of ends of segments. It returns True if segment intersect at single point, False if they are parallel, and changes value of global varaible _match_ if they match.
+Function _intersect_linalg_ receives coordinates of ends of segments. It returns True if segment intersect at single point, False if they are parallel, and changes value of global varaible _match_ if they match.
