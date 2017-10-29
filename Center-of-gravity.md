@@ -9,3 +9,6 @@ Print two numbers with two digits after the decimal point - the coordinates of t
 
 **Solution**
 An arbitrary point c(0,0) is chosen, and then the position vectors of centers of mass of triangles, multiplyed by sign areas of the triangles formed by this point and points of the polygon are summed and divided by the area of the polygon. As a result, we get a vector with same coordinates as the center of gravity.
+
+Funtion triang_centre receives coordinates of vertices of a triangle and returns the position vector of it's centre of mass.
+Function triang_sqr receives coordinates of vertices of a triangle and returns it's sign area.
