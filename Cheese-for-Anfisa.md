@@ -17,8 +17,11 @@ The area **_S_** of the figure formed by Anfisa when she cuts the piece; print t
 There are four cases, which we have to consider.
 
 
-1. **_Z = 0_**
-In fact cutting is't made, so **_S_** equals **_0_**
- 
+1. **_Z = 0_** 
+In fact cutting is't made, so **_S_** equals **_0_**.
 
+2. **_Z = 90_** 
+Then the formed figure is the diagonal section of the rectangular parallelepiped.
 
+3. cotz≥a∗2√2b  
+![](https://vectr.com/tmp/c1agDNASmi/c1njvAXvgE.svg?width=640&height=640&select=c1njvAXvgEpage0)
