@@ -23,5 +23,5 @@ In fact cutting is't made, so **_S_** equals **_0_**.
 2. **_Z = 90_** 
 Then the formed figure is the diagonal section of the rectangular parallelepiped.
 
-3. cotz≥a∗2√2b  
-![](https://vectr.com/tmp/c1agDNASmi/c1njvAXvgE.svg?width=640&height=640&select=c1njvAXvgEpage0)
+3. http://www.HostMath.com/Show.aspx?Code=%5Ccot%20z%20%5Cgeq%20%5Cfrac%7Ba*%5Csqrt%7B2%7D%7D%7B2b%7D 
+![](https://vectr.com/tmp/c1agDNASmi/c1njvAXvgE.svg?width=150&height=150&select=c1njvAXvgEpage0)
