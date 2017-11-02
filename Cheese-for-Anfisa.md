@@ -17,11 +17,16 @@ The area **_S_** of the figure formed by Anfisa when she cuts the piece; print t
 There are four cases, which we have to consider.
 
 
-1. **_Z = 0_** 
+![](http://latex.codecogs.com/gif.latex?1.%5C%2C%20Z%20%3D%200).
 In fact cutting is't made, so **_S_** equals **_0_**.
 
-2. **_Z = 90_** 
+![](http://latex.codecogs.com/gif.latex?2.%5C%2C%20Z%20%3D%2090).
 Then the formed figure is the diagonal section of the rectangular parallelepiped.
 
-3. ![](http://mathurl.com/yccbt9ty.png)  
-![](https://vectr.com/tmp/c1agDNASmi/c1njvAXvgE.svg?width=150&height=150&select=c1njvAXvgEpage0)
+![](http://latex.codecogs.com/gif.latex?3.%5C%2C%20%5Ccot%20Z%20%5Cgeq%20%5Cfrac%7Ba%5Csqrt%7B2%7D%7D%7B2b%7D).  
+![](https://vectr.com/tmp/c1agDNASmi/c1njvAXvgE.svg?width=150&height=150&select=c1njvAXvgEpage0)  
+Desired cross section is rectangular triangle **_ABC_**. **_AC = BC_**.  
+![](http://latex.codecogs.com/gif.latex?S%20%3D%20AB%20%5Ccdot%20h_%7BAB%7D%20%3D%20%5Cfrac%7Ba%5E%7B2%7D%7D%7B2%5Ccos%20Z%7D)  
+4. Else the desired section is a trapeze **_ABCD_**.  
+![](https://vectr.com/cyrillicw/aNMlC2khR.svg?width=150.92&height=150.05&select=affE3WWfU,c3iwSxg9xi,coLq2Gi3I,coRawaihB,a1YbnAJBcZ,a2UeWG0P43,cAzaW6Ju2,c4baeyxaYn,h1lkxWAH6B,a2AzHajx6l,bqjTCitVd,apalhMr2R,cqnFbS2Xk,a1LlvzpDNn,c5tNR71pL,a1xmfBw447,d7leSSCM6,a5B6lbFYgc,aaPt2M5ir,f3mfhi6mV3,awQlzAhRW,g1of9AHO9H&source=selection).
+Making some calculus we get, that
