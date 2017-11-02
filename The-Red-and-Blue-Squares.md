@@ -14,6 +14,6 @@ Function **_dfs_** searches the perimeter of the figure which consists of square
 ![](http://latex.codecogs.com/gif.latex?%5Cleft%20%5Clfloor%20p/4%20%5Cright%20%5Crfloor)  
 and  
 ![](http://latex.codecogs.com/gif.latex?%5Cleft%20%5Clceil%20p/4%20%5Cright%20%5Crceil).  
-**_p_** is the perimetre of the figure.
+**_p_** is the perimetre of the figure.  
 If it's possible to locate the given figure in such rectangle, then the differnce between the rectangle's square and the quantity of blue squares is the answer.
 Else we should build the rectangle, with a given perimeter, one side of which equals the maximum of change **_x_** or **_y_** coordinate in the given figure. Then differnce between the rectangle's square and the quantity of blue squares is the answer.
