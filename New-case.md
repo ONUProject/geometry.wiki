@@ -12,4 +12,4 @@ Print **1**, if the cabinet can be free carried through the door, and **0** othe
 
 **Solution**
 
-We must find smaller and medium sides of the case. Then if smaller side of the door bigger than smaller side if the case and bigger side of the door bigger than medium side of the case, it can be free carried through the door, else - no.
+We must find smaller and medium sides of the case. Then if smaller side of the door bigger than smaller side if the case and bigger side of the door bigger than medium side of the case, case can be free carried through the door, else - no.
