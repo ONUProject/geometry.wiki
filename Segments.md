@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/Segments.cpp)  
+
 **Condition of the problem**  
 Cut a segment with length L on the most quantity of parts the lengths of which are natural numbers, that from them it is not impossible to make a single triangle.  
 
