@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/TheRedAndBlueSquares.cpp)  
+
 **Condition of the problem**  
 Petrik and Vasil'ko prepared to the coming test ”perimeter and area of figures”. Petrik drew some geometrical figure. And painted some cells with blue color. Vasil'ko calculated the perimeter of the figure and drew the maximal number of red squares so that the perimeter of new figure remained the same. Write the program, that for the given coordinates of the painted blue squares finds the most amount of red squares that you can draw in such way, that the perimeter of new figure does not change after the set co-ordinates of the painted out dark blue squares.  
 
