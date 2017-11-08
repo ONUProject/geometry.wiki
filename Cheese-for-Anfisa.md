@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/TheCheeseForAnfisa.cpp)  
+
 **Condition of the problem**
 The master was making dinner for Anfisa which symbolize 2008 year. He used a special knife which cuts up the cheese on the identical rectangular parallelepipeds with basis like square with the side of **_A_** and the high **_B_**.
 
