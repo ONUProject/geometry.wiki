@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/CatScientist.cpp)  
+
 **Statement**  
 When the poet went out from the house he left for a cat **_N_** big fishes. The cat was chained up to oak. The length of chain was **_L_**. You have to calculate the quantity of day when the cat will senses the hunger. You know the coordinate of the chairman and the tail of each of the big fish. The cat will senses the hunger when he will eat less than **_K_** big fishes on the day. He can eat big fish if he can touch to one of its point. The coordinates of the oak is **_(0, 0)_**.  
 
