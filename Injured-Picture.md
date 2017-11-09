@@ -35,7 +35,7 @@ There are several cases which we have to consider.
 **_1.1.1.1_** **_AB_** is shorther than **_H_**.  
 ![](https://vectr.com/cyrillicw/b16WhZPoCl.svg?width=400&height=400&select=b16WhZPoClpage0)  
 The searched length is the length of **_OB_**.  
-![](http://latex.codecogs.com/gif.latex?OB%20%3D%20%5CPi%20%5Ccdot%20AB)
+![](http://latex.codecogs.com/gif.latex?OB%20%3D%20%5CPi%20%5Ccdot%20AB)  
 **_1.1.1.2_** **_AB_** is longer than **_H_**.  
 ![](https://vectr.com/cyrillicw/e7DMtarmu5.svg?width=400&height=357.65&select=a74XRbXTl,b1HX0yWbhL,bT6FPRSTK,bgUaT5XtZ,b8MXJGs6a,e3YJcJzmhp,c3TztxsKgA,daysyEDkT,a1xwfCAqWr,j710do2cu6,ddKAthnil&source=selection)  
 The searched length is the length of **_PB_**.  
