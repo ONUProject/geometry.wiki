@@ -78,4 +78,4 @@ The searched length is the length of **_PK_**.
 ![](https://vectr.com/cyrillicw/dy3XeXDGD.svg?width=400&height=398.78&select=a8hdvDbevL,c33WycOM3P,aRO23SM5L,heQskODV,a22AsL5ZYL,e43sirJnFc,a1cOdjUbJR,d5o5HcR25A,a1ynAtgLc6,a1eU7TWww,a3vFwi788y&source=selection).  
 Then the searched length is minimum between **_H_** and **_KT_**.  
 
-In all other cases the searched length equal zero.
+**In all other cases the searched length equal zero.**
