@@ -10,6 +10,6 @@ The first line contains the number of points n (3 ≤ n ≤ 1000) on the plane. 
 
 Print the perimeter of the polygon with one digit after the decimal point.
 
-**Solution**
+**[Solution](https://github.com/ONUProject/geometry/blob/master/Convex%20hull)**
 
 This solution is simply an implementation of [Graham-Andrew algorithm.](https://en.wikipedia.org/wiki/Graham_scan)
