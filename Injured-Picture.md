@@ -53,3 +53,12 @@ The searched length is the length of **_KM_**.
 **_1.1.2.1_** **_D_** belongs to the **_AB_** segment.  
 This case is similar to the previous one.
 The only difference is that we have to use **_AD_** segment instead of **_AC_** in formulas.
+
+**_1.2_** **_A_** belongs to the **_CD_** segment.  
+Instead of considering two cases: point **_A_** lies behind point **_C_** or behind point **_D_** we can find the minimum of distances between points **_A_** and **_C_** points **_A_** and **_D_** and work with the minimum because actually these two cases are equal.  
+**_a = min(AC, AD)_**.  
+**_1.2.1_** ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20AB%20%3C%20%5Csqrt%7Ba%5E2%20&plus;%20H%5E2%7D).  
+![](https://vectr.com/cyrillicw/b3eB4pVHn4.svg?width=400&height=537.68&select=bQjp0Xo5N,d1iLMENxdi,bASMrleio,a16SQOTk3M,e3V4HlctoP,a1NFw3Z799,aKm2GJTlg,b2ZiryoI4J,a36DMM9E4,k4cCShtu9p,d248y6zBX&source=selection)  
+The searched length is the length of **_KM_**.  
+![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20PB%20%3D%20AB%20%5Ccdot%20%5Carccos%5Cangle%20PAC%20%3D%20AB%20%5Ccdot%20%5Carccos%5Cfrac%7Ba%7D%7BAB%7D)  
+**_1.2.1_** ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20AB%20%5Cgeq%20%5Csqrt%7Ba%5E2%20&plus;%20H%5E2%7D)  
