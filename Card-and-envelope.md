@@ -12,3 +12,11 @@ If the card can be embedded in an envelope, print "Possible", if no - show "Impo
 
 **Solution**
 
+At first we arrange the size of the card and envelope. Next we check:
+
+1) Will the card fit into the envelope if its sides are parallel to the corresponding sides of the envelope? 
+(through a simple comparison)
+
+2) Will the card fit, if it lies in an envelope at an angle? (counting the maximum possible diagonal of the postcard)
+
+Finally, we output the answer.
