@@ -73,9 +73,7 @@ Instead of considering two cases: point **_A_** lies behind point **_C_** or beh
 The searched length is the length of **_PK_**.  
 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20PK%20%3D%20AB%20%5Ccdot%20%5Cleft%20%28%20%5Carcsin%20%5Cfrac%7BH%7D%7BAB%7D%20-%20arccos%20%5Cfrac%7Ba%7D%7BAB%7D%5Cright%20%29).  
 
-
 2. **_AB_** and **_CD_** don't lie on the same straight line.
 2.1 **_AB_** intersects **_CD_**.  
-![](https://vectr.com/cyrillicw/dy3XeXDGD.svg?width=400&height=398.78&select=a8hdvDbevL,c33WycOM3P,aRO23SM5L,heQskODV,a22AsL5ZYL,e43sirJnFc,a1cOdjUbJR,d5o5HcR25A,a1ynAtgLc6,a1eU7TWww,a3vFwi788y&source=selection).
-Then the searched length is minimum between **_H_** and **_KT_**
-
+![](https://vectr.com/cyrillicw/dy3XeXDGD.svg?width=400&height=398.78&select=a8hdvDbevL,c33WycOM3P,aRO23SM5L,heQskODV,a22AsL5ZYL,e43sirJnFc,a1cOdjUbJR,d5o5HcR25A,a1ynAtgLc6,a1eU7TWww,a3vFwi788y&source=selection).  
+Then the searched length is minimum between **_H_** and **_KT_**.
