@@ -59,6 +59,23 @@ Instead of considering two cases: point **_A_** lies behind point **_C_** or beh
 **_a = min(AC, AD)_**.  
 **_1.2.1_** ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20AB%20%3C%20%5Csqrt%7Ba%5E2%20&plus;%20H%5E2%7D).  
 ![](https://vectr.com/cyrillicw/b3eB4pVHn4.svg?width=400&height=537.68&select=bQjp0Xo5N,d1iLMENxdi,bASMrleio,a16SQOTk3M,e3V4HlctoP,a1NFw3Z799,aKm2GJTlg,b2ZiryoI4J,a36DMM9E4,k4cCShtu9p,d248y6zBX&source=selection)  
-The searched length is the length of **_KM_**.  
+The searched length is the length of **_PB_**.  
 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20PB%20%3D%20AB%20%5Ccdot%20%5Carccos%5Cangle%20PAC%20%3D%20AB%20%5Ccdot%20%5Carccos%5Cfrac%7Ba%7D%7BAB%7D)  
 **_1.2.1_** ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20AB%20%5Cgeq%20%5Csqrt%7Ba%5E2%20&plus;%20H%5E2%7D)  
+![](https://vectr.com/cyrillicw/d17NHXN792.svg?width=400&height=318.43&select=byWo7rXQF,a39KrBFDTG,a4D4y39mb,d79CZcdPp,d1E1G49r7u,aINIrZNSx,bNlqDUqP,a1MJGkYvin,dIBYvU1rD,anwfJLXeJ&source=selection)  
+The searched length is the length of **_PB_**.  
+![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20PB%20%3D%20AB%20%5Ccdot%20%5Carcsin%5Cangle%20PAC%20%3D%20AB%20%5Ccdot%20%5Carcsin%5Cfrac%7Ba%7D%7BAB%7D)  
+1.3 **_A_** and **_B_** don't belong to **_CD_**.
+Instead of considering two cases: point **_A_** lies behind point **_C_** or behind point **_D_** we can find the maximum of distances between points **_A_** and **_C_** points **_A_** and **_D_** and work with the maximim because actually these two cases are equal.  
+**_a = max(AC, AD)_**.  
+1.3.1 ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20AB%20%3C%20%5Csqrt%7Ba%5E2%20&plus;%20H%5E2%7D)  
+![](https://vectr.com/cyrillicw/d37yFJWDmA.svg?width=400&height=387.61&select=bnGsCzHrh,aQS8jjbLL,a1JIZ5AEnY,cRr6Qa5dR,a28CYuKDQA,a5zWRiEva,a8s0CtoIzP,fk5Hz6Wc1,aDCXtZLLZ,e3n45ffQB,a28Uo5iW5Y,dfattg1FI&source=selection)  
+The searched length is the length of **_PK_**.  
+![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20PK%20%3D%20AB%20%5Ccdot%20%5Cleft%20%28%20%5Carcsin%20%5Cfrac%7BH%7D%7BAB%7D%20-%20arccos%20%5Cfrac%7Ba%7D%7BAB%7D%5Cright%20%29).  
+
+
+2. **_AB_** and **_CD_** don't lie on the same straight line.
+2.1 **_AB_** intersects **_CD_**.  
+![](https://vectr.com/cyrillicw/dy3XeXDGD.svg?width=400&height=398.78&select=a8hdvDbevL,c33WycOM3P,aRO23SM5L,heQskODV,a22AsL5ZYL,e43sirJnFc,a1cOdjUbJR,d5o5HcR25A,a1ynAtgLc6,a1eU7TWww,a3vFwi788y&source=selection).
+Then the searched length is minimum between **_H_** and **_KT_**
+
