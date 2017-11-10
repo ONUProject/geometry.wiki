@@ -39,4 +39,17 @@ The searched length is the length of **_OB_**.
 **_1.1.1.2_** **_AB_** is longer than **_H_**.  
 ![](https://vectr.com/cyrillicw/e7DMtarmu5.svg?width=400&height=357.65&select=a74XRbXTl,b1HX0yWbhL,bT6FPRSTK,bgUaT5XtZ,b8MXJGs6a,e3YJcJzmhp,c3TztxsKgA,daysyEDkT,a1xwfCAqWr,j710do2cu6,ddKAthnil&source=selection)  
 The searched length is the length of **_PB_**.  
-![](http://latex.codecogs.com/gif.latex?PB%20%3D%20OB%20-%20OP%20%3D%20AB%5Cleft%20%28%20%5Cfrac%7B%5CPi%20%7D%7B2%7D%20-%20%5Cangle%20OAP%20%5Cright%20%29%20%3D%20AB%5Cleft%20%28%20%5Cfrac%7B%5CPi%20%7D%7B2%7D%20-%20%5Carccos%5Cleft%20%28%20%5Cfrac%7BAK%7D%7BAP%7D%20%5Cright%20%29%20%5Cright%20%29%20%3D%20AB%5Ccdot%20%5Carcsin%5Cleft%20%28%20%5Cfrac%7BH%7D%7BAB%7D%20%5Cright%20%29)
+![](http://latex.codecogs.com/gif.latex?PB%20%3D%20OB%20-%20OP%20%3D%20AB%5Cleft%20%28%20%5Cfrac%7B%5CPi%20%7D%7B2%7D%20-%20%5Cangle%20OAP%20%5Cright%20%29%20%3D%20AB%5Cleft%20%28%20%5Cfrac%7B%5CPi%20%7D%7B2%7D%20-%20%5Carccos%5Cleft%20%28%20%5Cfrac%7BAK%7D%7BAP%7D%20%5Cright%20%29%20%5Cright%20%29%20%3D%20AB%5Ccdot%20%5Carcsin%5Cleft%20%28%20%5Cfrac%7BH%7D%7BAB%7D%20%5Cright%20%29)  
+**_1.1.2_** **_B_** doesn't belong to the **_CD_** segment.  
+**_1.1.2.1_** **_C_** belongs to the **_AB_** segment.  
+**_1.1.2.1.1_** **_AB ≤ H_**.  
+![](https://vectr.com/cyrillicw/brGLVMzV.svg?width=297.57&height=400&select=a7ha9bsAn,j3hqaS8i5,b19T9M36FW,d1mXO6nHx0,azVMw62q,c26LPAVZYn,aqyPd7vUH,a1yFKKz0ls,a9cucnh4le,a1FQKCtOcL&source=selection)  
+The searched length is the length of **_OP_**.  
+![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20OP%20%3D%20AB%20*%20%5Cangle%20OAP%20%3D%20AB%20%5Carcsin%5Cleft%20%28%20%5Cfrac%7BAC%7D%7BAB%7D%20%5Cright%20%29).  
+**_1.1.2.1.2_** ![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20%5Cmathbf%7BAB%20%5Cleq%20%5Csqrt%7BAC%5E2%20&plus;%20H%5E2%7D%7D).  
+![](https://vectr.com/cyrillicw/a4Xp2ngesP.svg?width=400&height=318.43&select=b3jfkVxY7c,aHXE8wAuw,b9zcfHpGy,a14VisCgaS,bh47s1u39,arZ5WTLBA,ccK3bPlBi,aJBIsn9I2,gktJQRNh0,a1xEAF2JGF,a1cZOaMYQn,b43qYj9vb,b8wY5mvTZl&source=selection)  
+The searched length is the length of **_KM_**.  
+![](http://latex.codecogs.com/gif.latex?%5Cdpi%7B100%7D%20KM%20%3D%20OB%20-%20OK%20-%20MB%20%3D%20AB%5Cleft%20%28%20%5Cfrac%7B%5CPi%20%7D%7B2%7D%20-%20%5Carccos%5Cfrac%7BH%7D%7BAB%7D%20-%20%5Carccos%20%5Cfrac%7BAC%7D%7BAB%7D%20%5Cright%20%29%20%3D%20AB%5Cleft%20%28%20%5Carcsin%5Cfrac%7BH%7D%7BAB%7D%20-%20%5Carccos%20%5Cfrac%7BAC%7D%7BAB%7D%20%5Cright%20%29).  
+**_1.1.2.1_** **_D_** belongs to the **_AB_** segment.  
+This case is similar to the previous one.
+The only difference is that we have to use **_AD_** segment instead of **_AC_** in formulas.
