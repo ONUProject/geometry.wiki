@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/The%20boundary%20of%20the%20polygon)
+
 **Statement**
 
 Polygon in the plane defined by integer coordinates of its **N** vertices in the Cartesian coordinate system. Required to find the number of points with integer coordinates lying on the boundary of the polygon. The sides of each other not in contact (with the exception of the neighboring - in the tops) and do not intersect.
