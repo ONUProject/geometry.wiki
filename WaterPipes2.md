@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/WaterPipes2.cpp)
+
 **Statement**
 
 In the plan area is depicted **N** cottages, which have known coordinates **X, Y** (**i = 1 .. N**). What is the minimum length should be the total length of water pipes that connects all the houses **N** of the town, directly or through several intermediate houses? 
