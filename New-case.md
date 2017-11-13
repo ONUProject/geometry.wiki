@@ -1,3 +1,5 @@
+[Code of the program](https://github.com/ONUProject/geometry/blob/master/New%20case)
+
 **Statement**
 
 The size of the rectangular door **a**, **b** are given, and the size of the cabinet, which is shaped like a cuboid **x**, **y**, **z**. Is it possible to carry through the closet door, if allowed to carry it so that each edge of the cabinet was parallel or perpendicular to each side of the door.
