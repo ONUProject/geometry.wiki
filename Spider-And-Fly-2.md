@@ -16,4 +16,4 @@ The only number – the distance which will be covered by the spider with two di
 
 **Solution**
 
-Our function **dl** finds the distance between the two points. Function **ans** deploy our room and works only if **z1!!![](https://latex.codecogs.com/gif.latex?%5Cneq)c** or **x1=0** or **x1=a** or **y1=0** or **y1=b**. If it is not, then we consider 4 cases: **x1=0**, **x1=a**, **y1=0**,  **y1=b** and take minimum of them. The answer of the problem will be minimum of the current answer and the answer received by perpendicular lowering of the spider down plus distance between **(x1,y1)** ans **(x2,y2)**.
+Our function **dl** finds the distance between the two points. Function **ans** deploy our room and works only if **z1![](https://latex.codecogs.com/gif.latex?%5Cneq)c** or **x1=0** or **x1=a** or **y1=0** or **y1=b**. If it is not, then we consider 4 cases: **x1=0**, **x1=a**, **y1=0**,  **y1=b** and take minimum of them. The answer of the problem will be minimum of the current answer and the answer received by perpendicular lowering of the spider down plus distance between **(x1,y1)** ans **(x2,y2)**.
